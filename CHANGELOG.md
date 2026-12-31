@@ -2,15 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased](https://github.com/laravel/agent-detector/compare/v2.0.5...main)
+## [Unreleased](https://github.com/laravel/agent-detector/compare/v2.0.6...main)
+
+## [v2.0.6](https://github.com/laravel/agent-detector/compare/v2.0.5...v2.0.6) - 2026-12-23
+
+### What's Changed
+
+* Bump shivammathur/setup-php from 2.40.0 to 2.41.0 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/agent-detector/pull/36
+
+**Full Changelog**: https://github.com/laravel/agent-detector/compare/v2.0.5...v2.0.6
 
 ## [v2.0.5](https://github.com/laravel/agent-detector/compare/v2.0.4...v2.0.5) - 2026-10-20
 
 ### What's Changed
 
 * Remove security policy in favor of the org-wide default by [@pushpak1300](https://github.com/pushpak1300) in https://github.com/laravel/agent-detector/pull/32
-* Bump shivammathur/setup-php from 2.37.2 to 2.40.0 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/agent-detector/pull/33
-* [main] Adds ZCode detection by [@DarkGhostHunter](https://github.com/DarkGhostHunter) in https://github.com/laravel/agent-detector/pull/34
+* Bump shivammathur/setup-php from 2.37.2 to 2.40.0 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/agent-detector/pull/33
+* \[main\] Adds ZCode detection by [@DarkGhostHunter](https://github.com/DarkGhostHunter) in https://github.com/laravel/agent-detector/pull/34
 * Add Qwen Code, Crush, Windsurf, Zed Agent, Kiro IDE, Copilot cloud agent, and Jules detection by [@pushpak1300](https://github.com/pushpak1300) in https://github.com/laravel/agent-detector/pull/35
 
 ### New Contributors
@@ -32,20 +40,20 @@ All notable changes to this project will be documented in this file.
 ### What's Changed
 
 * Pin GitHub Actions to commit SHAs and add Dependabot config by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/agent-detector/pull/18
-* Bump the github-actions group with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/agent-detector/pull/19
-* Bump shivammathur/setup-php from 2.37.0 to 2.37.1 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/agent-detector/pull/20
+* Bump the github-actions group with 2 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/agent-detector/pull/19
+* Bump shivammathur/setup-php from 2.37.0 to 2.37.1 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/agent-detector/pull/20
 * Add Dependabot cooldown of 5 days by [@nunomaduro](https://github.com/nunomaduro) in https://github.com/laravel/agent-detector/pull/21
 * Enable Dependabot auto-merge by [@nunomaduro](https://github.com/nunomaduro) in https://github.com/laravel/agent-detector/pull/22
-* Bump actions/checkout from 6.0.2 to 6.0.3 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/agent-detector/pull/23
-* Bump shivammathur/setup-php from 2.37.1 to 2.37.2 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/agent-detector/pull/25
-* Bump actions/checkout from 6.0.3 to 7.0.0 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/agent-detector/pull/27
-* Bump actions/cache from 5.0.5 to 6.1.0 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/agent-detector/pull/28
-* Bump actions/checkout from 7.0.0 to 7.0.1 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/agent-detector/pull/29
+* Bump actions/checkout from 6.0.2 to 6.0.3 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/agent-detector/pull/23
+* Bump shivammathur/setup-php from 2.37.1 to 2.37.2 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/agent-detector/pull/25
+* Bump actions/checkout from 6.0.3 to 7.0.0 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/agent-detector/pull/27
+* Bump actions/cache from 5.0.5 to 6.1.0 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/agent-detector/pull/28
+* Bump actions/checkout from 7.0.0 to 7.0.1 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/agent-detector/pull/29
 * Add detection for JetBrains Junie by [@kamazee](https://github.com/kamazee) in https://github.com/laravel/agent-detector/pull/30
 
 ### New Contributors
 
-* [@dependabot](https://github.com/dependabot)[bot] made their first contribution in https://github.com/laravel/agent-detector/pull/19
+* [@dependabot](https://github.com/dependabot)\[bot\] made their first contribution in https://github.com/laravel/agent-detector/pull/19
 * [@nunomaduro](https://github.com/nunomaduro) made their first contribution in https://github.com/laravel/agent-detector/pull/21
 * [@kamazee](https://github.com/kamazee) made their first contribution in https://github.com/laravel/agent-detector/pull/30
 
@@ -55,7 +63,7 @@ All notable changes to this project will be documented in this file.
 
 ### What's Changed
 
-* [2.x] Detect Claude via AI_AGENT prefix by [@jackbayliss](https://github.com/jackbayliss) in https://github.com/laravel/agent-detector/pull/17
+* \[2.x\] Detect Claude via AI_AGENT prefix by [@jackbayliss](https://github.com/jackbayliss) in https://github.com/laravel/agent-detector/pull/17
 
 ### New Contributors
 
